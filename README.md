@@ -41,7 +41,7 @@ Additional settings, including project key and sheet name, can be configured acc
 ## Setup
 
 1. Create a Google Apps Script project.
-2. Add the source code from `Code_PUBLIC_MASKED.gs`.
+2. Add the source code from `Code.gs`.
 3. Configure the required Script Properties.
 4. Replace placeholder custom field mappings with the custom field IDs from your Jira project.
 5. Configure project-specific workflow statuses.
